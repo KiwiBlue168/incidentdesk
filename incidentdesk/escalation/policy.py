@@ -1,4 +1,4 @@
-"""Escalation steps: who is paged, and how long after opening, while nobody has acknowledged."""
+$"""Escalation steps: who is paged, and how long after opening, while nobody has acknowledged."""
 
 from dataclasses import dataclass
 from datetime import timedelta
